@@ -1,0 +1,6 @@
+{
+  "name": "Blueprint Collage Studio",
+  "description": "Create, customize, fill, grade, and animate private editorial photo collages directly in the browser with parametric layouts and AI reference-to-blueprint analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
